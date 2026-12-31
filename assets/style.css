@@ -243,6 +243,11 @@ p, li { margin: 0 0 12px; }
     linear-gradient(180deg, rgba(20, 16, 26, 0.55), rgba(20, 16, 26, 0.92)),
     url("/troll-memory/img/banner.jpg") center 30% / cover;
 }
+.cta-snakes {
+  background:
+    linear-gradient(180deg, rgba(20, 16, 26, 0.6), rgba(20, 16, 26, 0.92)),
+    url("/snakes-and-liars/img/table.jpg") center 35% / cover;
+}
 
 
 /* ---------- Footer ---------- */
